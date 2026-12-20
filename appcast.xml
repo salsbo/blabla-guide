@@ -6,13 +6,13 @@
     <description>Mises à jour de Blabla</description>
     <language>fr</language>
     <item>
-      <title>Version 1.7.0</title>
-      <pubDate>Sun, 20 Dec 2026 14:45:14 +0100</pubDate>
-      <sparkle:version>73</sparkle:version>
-      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <title>Version 1.7.1</title>
+      <pubDate>Sun, 20 Dec 2026 15:55:52 +0100</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Blabla 1.7.0. Détails sur <a href="https://blabla.besle.org">blabla.besle.org</a>.</p>]]></description>
-      <enclosure url="https://github.com/salsbo/blabla-guide/releases/download/v1.7.0/Blabla-Update.zip" sparkle:edSignature="l3YtAh/utMrse/sROBPKVGxx5z/vDlqsd/o64uMcPjcbiGELb31yPtD1a9kQqzkMojeRx+iuaD91Fi3UBCSHBw==" length="4691407" type="application/octet-stream" />
+      <description><![CDATA[<p>Blabla 1.7.1. Détails sur <a href="https://blabla.besle.org">blabla.besle.org</a>.</p>]]></description>
+      <enclosure url="https://github.com/salsbo/blabla-guide/releases/download/v1.7.1/Blabla-Update.zip" sparkle:edSignature="95KtrKh2sJKDkAaUYN0BJq5QDm+pybC740xBoBZou/9W7eAS8wu+LGvm4WwRNKkEO14/oOOTkgmS5Lx1bVDDAg==" length="4694857" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
